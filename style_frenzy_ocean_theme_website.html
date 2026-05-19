@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Style Frenzy | Mobile Hair Stylist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #02131d, #04334d, #065a82);
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,20,35,0.55), rgba(0,35,55,0.65)),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    max-width:850px;
+}
+
+.hero h1{
+    font-size:4.5rem;
+    margin-bottom:15px;
+    color:#b8f3ff;
+    text-shadow:0 0 20px rgba(130,220,255,0.4);
+}
+
+.hero p{
+    font-size:1.25rem;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 32px;
+    background:linear-gradient(135deg,#00a6c7,#00d4ff);
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.3s;
+    box-shadow:0 8px 25px rgba(0,180,255,0.3);
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    background:linear-gradient(135deg,#00d4ff,#7be7ff);
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.25);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h2{
+    color:#c9f7ff;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:0.95rem;
+}
+
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:2.7rem;
+    color:#9ee8ff;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.35);
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:25px;
+    transition:0.3s;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.service-card:hover{
+    transform:translateY(-5px);
+    background:rgba(255,255,255,0.12);
+}
+
+.service-card h3{
+    color:#7fe6ff;
+    margin-bottom:15px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+}
+
+.testimonials{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.testimonial{
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:25px;
+    backdrop-filter:blur(10px);
+}
+
+.testimonial h4{
+    margin-top:15px;
+    color:#9feeff;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:12px 0;
+    font-size:1.1rem;
+}
+
+footer{
+    background:#021018;
+    text-align:center;
+    padding:25px;
+    color:#9cc7d8;
+}
+
+.wave{
+    height:120px;
+    background:url('https://svgshare.com/i/17xA.svg');
+    background-size:cover;
+    margin-top:-5px;
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <h2>Style Frenzy</h2>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header>
+    <div class="hero">
+        <h1>Style Frenzy</h1>
+
+        <p>
+            Professional Mobile Hairstylist bringing salon-quality hair services
+            directly to your home with a luxury Cape Town ocean-inspired vibe.
+        </p>
+
+        <a href="https://wa.me/27759246686" class="btn">
+            Book on WhatsApp
+        </a>
+    </div>
+</header>
+
+<div class="wave"></div>
+
+<section id="about">
+    <div class="section-title">
+        <h2>About Style Frenzy</h2>
+    </div>
+
+    <div class="about">
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1200&auto=format&fit=crop" alt="Hair Stylist">
+        </div>
+
+        <div>
+            <p>
+                Style Frenzy is a professional mobile hairstyling business offering beautiful,
+                affordable hair services in the comfort of your own home.
+            </p>
+
+            <br>
+
+            <p>
+                From cuts and colours to balayage, Brazilian blow waves,
+                funky colours, weddings and upstyles — every client gets a personalised luxury experience.
+            </p>
+
+            <br>
+
+            <p>
+                Offering professional home-call hairstyling services across Johannesburg for ladies, gents and kids with passion, creativity and years of experience.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="services" style="background:rgba(0,0,0,0.18);">
+
+    <div class="section-title">
+        <h2>Services</h2>
+    </div>
+
+    <div class="services">
+
+        <div class="service-card">
+            <h3>Hair Cuts</h3>
+            <p>Ladies, gents and kids cuts professionally done in your home.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Colours & Balayage</h3>
+            <p>Highlights, blondes, root touch-ups and fashion colours.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Brazilian Blow Waves</h3>
+            <p>Silky smooth anti-frizz treatments with incredible results.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Weddings & Upstyles</h3>
+            <p>Elegant styles for weddings, matric dances and events.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Hair Transformations</h3>
+            <p>Colour corrections and dramatic before-and-after makeovers.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Seasonal Specials</h3>
+            <p>Affordable promotions and package deals throughout the year.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="gallery">
+
+    <div class="section-title">
+        <h2>Gallery</h2>
+    </div>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop">
+
+        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=1200&auto=format&fit=crop">
+
+        <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?q=80&w=1200&auto=format&fit=crop">
+
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1200&auto=format&fit=crop">
+
+    </div>
+</section>
+
+<section id="reviews" style="background:rgba(0,0,0,0.18);">
+
+    <div class="section-title">
+        <h2>Client Love</h2>
+    </div>
+
+    <div class="testimonials">
+
+        <div class="testimonial">
+            <p>
+                “Absolutely love my hair!! Thank you so much!!”
+            </p>
+
+            <h4>— Jessica Cloete</h4>
+        </div>
+
+        <div class="testimonial">
+            <p>
+                “Mentally thrilled with my new look!!! Lady you are epic and then some 💜”
+            </p>
+
+            <h4>— Amanda Kuhrau</h4>
+        </div>
+
+        <div class="testimonial">
+            <p>
+                “Very happy client! Thanx Kris xxx”
+            </p>
+
+            <h4>— Theresa Swartz</h4>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+
+    <div class="section-title">
+        <h2>Contact</h2>
+    </div>
+
+    <div class="contact">
+        <p>📞 075 924 6686</p>
+        <p>📍 Home Calls Across Johannesburg</p>
+        <p>🕒 Open Daily</p>
+
+        <br>
+
+        <a href="https://wa.me/27759246686" class="btn">
+            WhatsApp For Booking
+        </a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Style Frenzy | Ocean Luxury Hair Experience
+</footer>
+
+</body>
+</html>
